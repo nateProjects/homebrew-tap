@@ -5,9 +5,9 @@ class MacDwarf < Formula
   sha256 "15c37eb996005f2becc18419a982f9007682a26b159daa012d502420243ce670"
   license "MIT"
 
+  depends_on "container"
   depends_on arch: :arm64
   depends_on macos: :tahoe
-  depends_on "container"
 
   def install
     libexec.install "docker", "scripts"
